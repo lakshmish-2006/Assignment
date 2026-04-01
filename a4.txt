@@ -1,1 +1,2 @@
 a4.txt in branch1
+Updated file now in master and branch1
